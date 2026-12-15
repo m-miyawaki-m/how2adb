@@ -15,6 +15,7 @@ Android Studio の **Android SDK** と **adb（Android Debug Bridge）** を基�
 | 07 | [Log と Timber](docs/07-log-vs-timber.md) | android.util.Log と Timber の比較、Timber の導入方法（依存追加・Tree・ファイル / Crashlytics 出力・移行）、WebView アプリでの使い分け |
 | 08 | [正式版への入れ替え手順書](docs/08-migrate-to-official-sdk.md) | 非公式・古い SDK / adb（社内 zip、Homebrew / apt / Chocolatey 版、他ツール同梱、古い構成）を公式配布物に統一する考え方と手順。事前調査、バックアップ、旧版の停止、導入、環境変数・PATH、Android Studio 設定、動作確認、切り戻し、OS 別の違い、トラブル |
 | 09 | [プラグインのシーケンス図](docs/09-plugin-sequence.md) | Vue + Vuetify（WebView）から Capacitor プラグイン経由で Java / Kotlin を呼ぶ流れを Mermaid のシーケンス図で解説。resolve / reject、ネイティブからのイベント通知、console.log と Log.d / Timber のログの届き方、Vue から logcat に書くロガープラグイン、Cordova との違い |
+| 10 | [懸念点マップ](docs/10-concerns-mindmap.md) | Capacitor + Vue / Vuetify のアプリ開発で気にすべき点を、開発環境・フロント・ブリッジ・ネイティブ・デバッグ・ビルド配布・セキュリティ・テスト・運用のマインドマップで整理。01〜09 でカバー済み / 一部のみ / 不足を区別し、次に書くノートの優先順位を提示 |
 | 11 | [WebView で動かすときの注意点](docs/11-webview-cautions.md) | Capacitor + Vue / Vuetify を WebView で動かすときのずれと対処。WebView の版とビルド対象、同梱 / サーバー読み込み、edge-to-edge とセーフエリア（SystemBars）、戻るボタン、キーボード、CORS・平文通信、復帰とプロセス終了、保存場所、セキュリティ、見た目の細部、リリース前チェックリスト |
 
 ## おすすめの読み方
