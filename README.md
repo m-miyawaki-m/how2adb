@@ -9,6 +9,9 @@ Android Studio の **Android SDK** と **adb（Android Debug Bridge）** を基�
 | 01 | [概念編](docs/01-concepts.md) | SDK のパッケージ構成（Platform / Build-Tools / Platform-Tools / Emulator / cmdline-tools）、API レベル、adb のクライアント・サーバー・adbd 構成、認証、USB と Wi‑Fi 接続の違い |
 | 02 | [利用方法編](docs/02-usage.md) | SDK のインストール、`ANDROID_HOME` と PATH の設定、USB / ワイヤレスデバッグでの接続、エミュレータ、典型的なワークフロー、トラブルシューティング |
 | 03 | [主なコマンド編](docs/03-commands.md) | adb（devices / install / shell / logcat / push / pull / pm / am / dumpsys / screencap / forward / reverse など）、sdkmanager、avdmanager、emulator |
+| 04 | [chrome://inspect 編](docs/04-chrome-inspect.md) | WebView・Chrome のリモートデバッグの仕組みと使い方、`setWebContentsDebuggingEnabled`、Capacitor / Cordova での状況、開発サーバーへの接続、トラブル対処 |
+| 05 | [android.util.Log 編](docs/05-android-util-log.md) | 標準のログ API、ログレベルとタグ、リリースでの扱い、JS（Vue など）のログとの関係、Timber |
+| 06 | [ログ取得方法まとめ](docs/06-log-collection.md) | Android Studio Logcat のフィルタ、adb logcat の絞り込み、WebView の JS ログ、クラッシュ・ANR、bugreport |
 
 ## おすすめの読み方
 
