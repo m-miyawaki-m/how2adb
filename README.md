@@ -12,6 +12,7 @@ Android Studio の **Android SDK** と **adb（Android Debug Bridge）** を基�
 | 04 | [chrome://inspect 編](docs/04-chrome-inspect.md) | WebView・Chrome のリモートデバッグの仕組みと使い方、`setWebContentsDebuggingEnabled`、Capacitor / Cordova での状況、開発サーバーへの接続、トラブル対処 |
 | 05 | [android.util.Log 編](docs/05-android-util-log.md) | 標準のログ API、ログレベルとタグ、リリースでの扱い、JS（Vue など）のログとの関係、Timber |
 | 06 | [ログ取得方法まとめ](docs/06-log-collection.md) | Android Studio Logcat のフィルタ、adb logcat の絞り込み、WebView の JS ログ、クラッシュ・ANR、bugreport |
+| 07 | [Log と Timber](docs/07-log-vs-timber.md) | android.util.Log と Timber の比較、Timber の導入方法（依存追加・Tree・ファイル / Crashlytics 出力・移行）、WebView アプリでの使い分け |
 
 ## おすすめの読み方
 

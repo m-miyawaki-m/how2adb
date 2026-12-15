@@ -161,6 +161,8 @@ webView.webChromeClient = object : WebChromeClient() {
 
 ## 6. Timber との関係
 
+> 詳しい比較・導入方法・使い分けは [07. Log と Timber](07-log-vs-timber.md) を参照。
+
 **Timber** は `android.util.Log` を薄く包んだ定番のサードパーティライブラリ（Jake Wharton 作）。
 
 | | android.util.Log | Timber |
