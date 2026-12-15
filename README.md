@@ -14,6 +14,7 @@ Android Studio の **Android SDK** と **adb（Android Debug Bridge）** を基�
 | 06 | [ログ取得方法まとめ](docs/06-log-collection.md) | Android Studio Logcat のフィルタ、adb logcat の絞り込み、WebView の JS ログ、クラッシュ・ANR、bugreport |
 | 07 | [Log と Timber](docs/07-log-vs-timber.md) | android.util.Log と Timber の比較、Timber の導入方法（依存追加・Tree・ファイル / Crashlytics 出力・移行）、WebView アプリでの使い分け |
 | 08 | [正式版への入れ替え手順書](docs/08-migrate-to-official-sdk.md) | 非公式・古い SDK / adb（社内 zip、Homebrew / apt / Chocolatey 版、他ツール同梱、古い構成）を公式配布物に統一する考え方と手順。事前調査、バックアップ、旧版の停止、導入、環境変数・PATH、Android Studio 設定、動作確認、切り戻し、OS 別の違い、トラブル |
+| 09 | [プラグインのシーケンス図](docs/09-plugin-sequence.md) | Vue + Vuetify（WebView）から Capacitor プラグイン経由で Java / Kotlin を呼ぶ流れを Mermaid のシーケンス図で解説。resolve / reject、ネイティブからのイベント通知、console.log と Log.d / Timber のログの届き方、Vue から logcat に書くロガープラグイン、Cordova との違い |
 
 ## おすすめの読み方
 
